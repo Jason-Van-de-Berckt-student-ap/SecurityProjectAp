@@ -1,4 +1,5 @@
-# EASM Scanner - External Attack Surface Management
+# EASM Scanner - External Attack Surface Management OUTDATED
+_Er kunnen in deze huidige versie kwetbaarhgeden zitten. Bekijk deze goed voordat je dit project in productie draait. Er wordt niet meer aan dit project verdergewerkt._
 
 ## Overzicht
 
